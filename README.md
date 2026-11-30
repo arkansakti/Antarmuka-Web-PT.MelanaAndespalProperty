@@ -16,6 +16,50 @@ Dokumentasi ini menjelaskan struktur direktori dan fungsi masing-masing file pad
 
 ---
 
+## Cara Pemasangan & Menjalankan Prototipe
+
+### 1. Prasyarat
+Pastikan sudah terpasang di komputer Anda:
+- **Node.js** (disarankan versi LTS terbaru) dan **npm** (biasanya sudah termasuk saat install Node.js).
+- **Git** (jika mengambil kode dari repository).
+
+Cek instalasi dengan perintah:
+```bash
+node -v
+npm -v
+```
+
+### 2. Clone Repository (jika dari GitHub)
+```bash
+git clone https://github.com/arkansakti/Antarmuka-Web-PT.MelanaAndespalProperty.git
+cd Antarmuka-Web-PT.MelanaAndespalProperty
+```
+*(Jika Anda sudah berada di folder `frontend/` secara lokal, langsung lanjut ke langkah berikutnya.)*
+
+### 3. Pasang Dependency
+Jalankan perintah berikut di dalam folder `frontend/`:
+```bash
+npm install
+```
+Perintah ini akan mengunduh semua dependency yang tercatat di `package.json` dan `package-lock.json` (seperti React, Vite, Tailwind CSS, React Router, Lucide Icons, Axios, dan Sonner) ke folder `node_modules/`.
+
+### 4. Jalankan Server Development
+```bash
+npm run dev
+```
+Setelah berjalan, buka URL lokal yang tampil di terminal (default Vite: `http://localhost:5173`).
+
+### 5. Build untuk Produksi (Opsional)
+```bash
+npm run build
+```
+Hasil build statis akan dibuat otomatis di folder `dist/`.
+
+> **Catatan Mode Prototipe (Tanpa Backend):**
+> Aplikasi frontend ini dapat langsung dijalankan tanpa menyalakan server backend. Jika backend (`http://localhost:8000`) belum aktif, daftar properti akan otomatis menggunakan data dummy dari `src/mock.js`, dan tombol login **Admin** di navbar tetap dapat masuk ke `/admin` dalam mode frontend.
+
+---
+
 ## Pohon Direktori
 
 ```text
