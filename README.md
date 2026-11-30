@@ -56,7 +56,7 @@ npm run build
 Hasil build statis akan dibuat otomatis di folder `dist/`.
 
 > **Catatan Mode Prototipe (Tanpa Backend):**
-> Aplikasi frontend ini dapat langsung dijalankan tanpa menyalakan server backend. Jika backend (`http://localhost:8000`) belum aktif, daftar properti akan otomatis menggunakan data dummy dari `src/mock.js`, dan tombol login **Admin** di navbar tetap dapat masuk ke `/admin` dalam mode frontend.
+> Aplikasi frontend ini dapat langsung dijalankan tanpa menyalakan server backend. Jika backend (`http://localhost:8000`) belum aktif, daftar properti akan otomatis menggunakan data dummy dari `src/mock.js`.
 
 ---
 
